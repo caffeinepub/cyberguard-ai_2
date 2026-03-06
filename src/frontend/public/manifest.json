@@ -1,0 +1,43 @@
+{
+  "name": "CyberGuard AI — Cyber Threat Detection",
+  "short_name": "CyberGuard AI",
+  "description": "AI-powered real-time phishing and cyber threat detection. Analyze URLs, emails, and passwords instantly.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0b14",
+  "theme_color": "#0a0b14",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/assets/generated/cyberguard-icon-192.dim_192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/generated/cyberguard-icon-512.dim_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity", "security"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Check URL",
+      "short_name": "URL Check",
+      "description": "Scan a URL for phishing threats",
+      "url": "/?module=url",
+      "icons": [{ "src": "/assets/generated/cyberguard-icon-192.dim_192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Analyze Email",
+      "short_name": "Email Scan",
+      "description": "Analyze an email for threats",
+      "url": "/?module=email",
+      "icons": [{ "src": "/assets/generated/cyberguard-icon-192.dim_192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}
